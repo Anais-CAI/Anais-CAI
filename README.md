@@ -41,8 +41,6 @@ I am currently a PhD student in Computer Science at **Durham University**, worki
 | **[World Models & JEPA Notes](#)** | Structured research notes and minimal implementations | `JEPA` · `PyTorch` |
 | **[RL for Multi-Agent Systems](#)** | Simulation benchmarks and policy training pipelines | `MARL` · `Simulation` |
 
-*(Tip: Replace `#` above with your actual repository URLs once you publish them.)*
-
 ---
 
 ### 📊 GitHub Activity & Contacts
